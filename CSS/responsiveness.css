@@ -1,0 +1,36 @@
+/* Mobile & tablet */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .profile-image img {
+    width: 130px;
+    height: 130px;
+  }
+
+  .section {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .skills ul,
+  .portfolio-links ul {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+
+  section > h3 {
+    font-size: 1.1rem;
+  }
+}

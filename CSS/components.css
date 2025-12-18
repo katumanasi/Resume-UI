@@ -1,0 +1,35 @@
+/* Section */
+.section h3 {
+  font-weight: 600;
+  padding-bottom: 4px;
+  color: #0f172a;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+/* Skills */
+.skills ul li {
+  background-color: #ffffff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  font-size: 0.85rem;
+}
+
+/* Portfolio links */
+.portfolio-links a {
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.portfolio-links a:hover {
+  background-color: #e5e7eb;
+  text-decoration: none;
+}
+
+.education-item:hover,
+.project-item:hover,
+.experience-item:hover {
+  transform: translateY(-2px);
+  transition: transform 0.2s ease;
+}
